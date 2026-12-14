@@ -4,13 +4,13 @@ dominio: backend
 ---
 # Backend
 
-Como eu desenvolvo backend: Node.js, NestJS, PostgreSQL, AWS.
+Como o backend é desenvolvido neste vault, em qualquer stack (ex.: Node.js, NestJS, PostgreSQL, AWS).
 
 | Pasta | O que vai | Tipo |
 |---|---|---|
-| `convencoes/` | Como eu codifico e estruturo (tags `codificacao`, `estrutura`) | `convencao` |
+| `convencoes/` | Como o código é escrito e estruturado (tags `codificacao`, `estrutura`) | `convencao` |
 | `decisoes/` | Escolhas de backend com trade-off | `decisao` |
-| `patterns/` | Patterns que já usei e como usei no meu stack | `pattern` |
+| `patterns/` | Patterns já usados em código real e como foram aplicados no stack | `pattern` |
 | `aprendizados/` | Bugs e lições com causa não óbvia | `aprendizado` |
 | `refatoracoes/` | Refactors concluídos: smell → ação → resultado | `refatoracao` |
 

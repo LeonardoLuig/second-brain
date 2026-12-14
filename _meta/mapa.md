@@ -3,11 +3,11 @@ tipo: indice
 ---
 # Mapa do vault
 
-Ponto de entrada, para mim e para a IA.
+Ponto de entrada, para você e para a IA.
 
 ## Regiões
-- [[10-backend/_index|Backend]]: Node.js, NestJS, PostgreSQL, AWS
-- [[20-frontend/_index|Frontend]]: React, TypeScript
+- [[10-backend/_index|Backend]]: servidor, APIs, dados e infra (ex.: Node.js, NestJS, PostgreSQL, AWS)
+- [[20-frontend/_index|Frontend]]: interface e cliente (ex.: React, TypeScript)
 - [[30-arquitetura/_index|Arquitetura]]: decisões que cruzam regiões e princípios
 - [[40-requisitos/_index|Requisitos]]: checklists e armadilhas de levantamento
 - [[50-projetos/_index|Projetos]]: contexto de cada projeto

@@ -3,7 +3,7 @@ tipo: indice
 ---
 # Inbox
 
-Capturas rápidas feitas durante o desenvolvimento, por mim ou pela IA.
+Capturas rápidas feitas durante o desenvolvimento, por você ou pela IA.
 
 - Nome: `AAAA-MM-DD-titulo-curto.md`
 - Template: [[_meta/templates/captura|captura]]

@@ -18,10 +18,10 @@ atualizado: {{date}}
 ## Por que incomodava
 %% A dor concreta: bug recorrente, dificuldade de testar, mudança cara. %%
 
-## O que fiz
+## O que foi feito
 %% Os passos principais e a rede de segurança (testes) usada. %%
 
 ## Resultado
 %% O que melhorou de forma observável. %%
 
-## Faria diferente
+## O que fazer diferente da próxima vez

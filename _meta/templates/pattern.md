@@ -13,16 +13,16 @@ atualizado: {{date}}
 # {{title}}
 %% NÃO explique o que é o pattern, a IA já sabe. Registre o SEU uso dele. %%
 
-## Onde usei
+## Onde foi usado
 %% Projeto, módulo, problema concreto. Linke o projeto. %%
 
-## Como implemento no meu stack
+## Como é implementado no stack
 %% As escolhas específicas: tabela, lib, TTL, onde fica na arquitetura. %%
 
-## Quando NÃO uso
+## Quando NÃO usar
 %% Os casos em que o pattern é exagero ou atrapalha. %%
 
-## Armadilhas que encontrei
+## Armadilhas encontradas
 
 ## Regra de bolso
 %% Uma frase que resume quando usar. %%

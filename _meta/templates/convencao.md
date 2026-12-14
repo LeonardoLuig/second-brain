@@ -18,7 +18,7 @@ atualizado: {{date}}
 
 ## Por quê
 
-## Como aplico
+## Como é aplicada
 %% Descrição ou trecho CURTO do seu código real. Nada de exemplo genérico. %%
 
 ## Exceções

@@ -11,11 +11,11 @@ Poucas regras, seguidas sempre. É isso que faz a busca da IA funcionar.
 |---|---|---|---|
 | `captura` | "O que aconteceu agora?" | `00-inbox/` | `AAAA-MM-DD-titulo-curto` |
 | `decisao` | "Por que escolhemos X e não Y?" | `*/decisoes/` ou `30-arquitetura/decisoes/` | A decisão: `usar-outbox-para-eventos-de-pedido` |
-| `convencao` | "Como eu faço X?" | `*/convencoes/` ou `30-arquitetura/principios/` | Uma afirmação: `erros-de-dominio-viram-result-nao-exception` |
-| `pattern` | "Como e quando EU uso o pattern X?" | `*/patterns/` | Nome do pattern: `idempotency-key` |
-| `aprendizado` | "O que esse problema me ensinou?" | `*/aprendizados/` ou `40-requisitos/` | A lição: `pool-do-pg-esgota-sem-release-no-finally` |
-| `refatoracao` | "O que melhorei, como e por quê?" | `*/refatoracoes/` | O que mudou: `extrair-mapper-do-controller-de-pedidos` |
-| `checklist` | "O que não posso esquecer em X?" | `40-requisitos/` ou região | `checklist-...` |
+| `convencao` | "Como X é feito aqui?" | `*/convencoes/` ou `30-arquitetura/principios/` | Uma afirmação: `erros-de-dominio-viram-result-nao-exception` |
+| `pattern` | "Como e quando o pattern X é usado AQUI?" | `*/patterns/` | Nome do pattern: `idempotency-key` |
+| `aprendizado` | "O que esse problema ensinou?" | `*/aprendizados/` ou `40-requisitos/` | A lição: `pool-do-pg-esgota-sem-release-no-finally` |
+| `refatoracao` | "O que foi melhorado, como e por quê?" | `*/refatoracoes/` | O que mudou: `extrair-mapper-do-controller-de-pedidos` |
+| `checklist` | "O que não pode ser esquecido em X?" | `40-requisitos/` ou região | `checklist-...` |
 | `projeto` | "Qual o contexto deste projeto?" | `50-projetos/` | Nome do projeto: `portal-vendas` |
 | `indice` | Navegação | `_index.md`, `_meta/` | — |
 

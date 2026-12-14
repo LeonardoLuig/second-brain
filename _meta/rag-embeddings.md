@@ -51,7 +51,7 @@ Sinais de que chegou a hora:
 **Por quê:**
 - Embeddings são bons em conceito e ruins em correspondência exata: nome de lib, código de erro (`ECONNRESET`), nome de tabela, nome de variável.
 - A busca textual acerta o exato e a vetorial acerta o conceito. Juntas, cobrem os dois tipos de pergunta.
-- No seu stack isso cabe num Postgres só: `pgvector` para os vetores e o full-text search nativo com a configuração `portuguese` (stemming em PT).
+- Ex.: em um stack com PostgreSQL, isso cabe num banco só: `pgvector` para os vetores e o full-text search nativo com a configuração `portuguese` (stemming em PT).
 
 ## 4. Um chunk por nota (ou por seção)
 
