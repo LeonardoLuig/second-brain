@@ -1,6 +1,7 @@
 # Estado da interface do Obsidian (muda a cada clique, não é conhecimento)
 .obsidian/workspace.json
 .obsidian/workspace-mobile.json
+.obsidian/graph.json
 .obsidian/cache
 
 # Lixeira do Obsidian
