@@ -1,0 +1,34 @@
+views:
+  - type: table
+    name: Inbox
+    filters:
+      and:
+        - file.inFolder("00-inbox")
+        - 'tipo == "captura"'
+    order:
+      - file.name
+      - alvo
+      - dominio
+      - origem
+      - criado
+  - type: table
+    name: Rascunhos
+    filters:
+      and:
+        - 'status == "rascunho"'
+    order:
+      - file.name
+      - tipo
+      - dominio
+      - atualizado
+  - type: table
+    name: Notas ativas
+    filters:
+      and:
+        - 'status == "ativo"'
+    order:
+      - file.name
+      - tipo
+      - dominio
+      - stack
+      - atualizado

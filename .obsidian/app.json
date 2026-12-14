@@ -1,0 +1,9 @@
+{
+  "userIgnoreFilters": [
+    "90-arquivo/"
+  ],
+  "newFileLocation": "folder",
+  "newFileFolderPath": "00-inbox",
+  "attachmentFolderPath": "_meta/anexos",
+  "alwaysUpdateLinks": true
+}
