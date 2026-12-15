@@ -2,7 +2,7 @@
 tipo: convencao
 dominio: 
 stack: []
-status: ativo
+status: rascunho
 tags: []
 projetos: []
 fontes: []
@@ -14,12 +14,12 @@ atualizado: {{date}}
 %% Título afirmativo, ex.: "Erros de domínio viram Result, não exception". %%
 
 ## Regra
-%% Uma ou duas frases, sem ambiguidade. A IA vai seguir isto ao pé da letra. %%
+%% Uma ou duas frases, sem ambiguidade e sem depender da stack. A IA vai seguir isto ao pé da letra, inclusive em outra stack. %%
 
 ## Por quê
 
 ## Como é aplicada
-%% Descrição ou trecho CURTO do seu código real. Nada de exemplo genérico. %%
+%% Aqui entra a stack: descrição ou trecho CURTO do seu código real. Nada de exemplo genérico. %%
 
 ## Exceções
 %% Quando é aceitável quebrar a regra. Sem isso, a IA nunca vai quebrar. %%

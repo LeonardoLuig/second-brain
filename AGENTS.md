@@ -20,8 +20,23 @@ Nunca copie nem resuma documentação pública (RFCs, docs de framework, artigos
 
 1. Comece por `_meta/mapa.md` para se localizar.
 2. Se a tarefa for de um projeto, leia a nota dele em `50-projetos/`.
-3. Busque convenções e decisões da stack ou do tema da tarefa: notas com `tipo: convencao` ou `tipo: decisao`, filtrando por `stack`, `dominio` e `tags`.
-4. Ignore `90-arquivo/` (material antigo de referência, não é conhecimento do dev) e `_meta/templates/`.
+3. Busque o que vale para a tarefa: notas com `tipo: convencao`, `tipo: decisao` ou `tipo: pattern`, filtradas conforme a tabela "Como filtrar" abaixo.
+4. Antes de começar uma feature ou levantar requisitos, abra as armadilhas conhecidas: os `tipo: checklist` do domínio e os `tipo: aprendizado` da stack e do projeto.
+5. Se a tarefa for numa stack sem notas, use as notas da stack principal do dev (`node`, `nestjs`, `typescript`) como norte. Siga a **Regra** e o **Por quê** delas e adapte só o **Como é aplicada** à stack da tarefa. Avise o dev de que está transpondo a convenção de outra stack.
+6. Ignore `90-arquivo/` (material antigo de referência, não é conhecimento do dev) e `_meta/templates/`.
+
+### Como filtrar
+
+Campo vazio significa "vale para todos". Por isso, um filtro por `stack`, `projetos` ou `tags` sempre inclui as notas em que esse campo está vazio.
+
+| Propriedade | Quando filtrar | Como |
+|---|---|---|
+| `tipo` | Sempre | Define o que você procura (passos 3 e 4). |
+| `dominio` | Sempre | O domínio da tarefa **+** `arquitetura`, que vale para todas as regiões. Para checklists, use `requisitos`. |
+| `stack` | Só quando a tarefa depende da stack (código, lib, framework) | A stack da tarefa **+** as notas com `stack` vazio. Nunca use como único filtro. Se for uma stack sem notas, veja o passo 5. |
+| `projetos` | Quando a tarefa é de um projeto | As notas do projeto **+** as notas com `projetos` vazio (gerais). Quando as duas divergem, vale a do projeto. |
+| `tags` | Para refinar por tema (`api`, `dados`, `resiliencia`...) | Só com valores de `_meta/taxonomia.md`. É refinamento: se o resultado vier vazio, tire o filtro de tag antes de concluir que não há nota. |
+| `status` | Sempre | `ativo` é regra. `rascunho` ainda não foi conferido pelo dev: use como pista e avise o dev se ele pesar na decisão. `obsoleto` fica fora; siga `substituida_por`. |
 
 **Prioridade:** uma nota com `status: ativo` vale mais que o seu conhecimento geral. Se a nota contradiz o que você faria, siga a nota. Se achar que ela está errada ou desatualizada, diga isso ao dev e pergunte. Não ignore a nota em silêncio.
 
@@ -90,7 +105,7 @@ Capturar é barato e rápido; organizar vem depois.
 tipo: captura
 alvo: convencao        # decisao | convencao | pattern | aprendizado | refatoracao | checklist
 dominio: backend       # backend | frontend | arquitetura | requisitos
-stack: [node, postgres]
+stack: [node, nestjs]
 projeto:               # opcional, ex.: portal-vendas
 nota_existente:        # opcional: caminho da nota que esta captura atualiza
 origem: ia             # ia | dev

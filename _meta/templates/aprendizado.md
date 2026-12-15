@@ -2,7 +2,7 @@
 tipo: aprendizado
 dominio: 
 stack: []
-status: ativo
+status: rascunho
 tags: []
 projetos: []
 fontes: []

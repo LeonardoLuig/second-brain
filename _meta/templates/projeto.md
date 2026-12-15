@@ -2,7 +2,7 @@
 tipo: projeto
 dominio: 
 stack: []
-status: ativo
+status: rascunho
 repo: 
 tags: []
 criado: {{date}}

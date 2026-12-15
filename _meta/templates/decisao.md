@@ -2,7 +2,7 @@
 tipo: decisao
 dominio: 
 stack: []
-status: ativo
+status: rascunho
 tags: [arquitetura]
 projetos: []
 fontes: []

@@ -27,7 +27,7 @@ Um pattern ou decisão que vale para backend e frontend vai na região principal
 |---|---|---|
 | `tipo` | um dos tipos acima | sim |
 | `dominio` | `backend`, `frontend`, `arquitetura`, `requisitos` | sim |
-| `stack` | lista, ex.: `[node, nestjs, postgres]` | quando se aplica |
+| `stack` | lista do vocabulário abaixo, ex.: `[node, nestjs, typescript]` | quando se aplica |
 | `status` | `rascunho`, `ativo`, `obsoleto` | sim (exceto captura) |
 | `tags` | vocabulário abaixo | sim, mesmo que vazio |
 | `projetos` | lista de links: `["[[portal-vendas]]"]` | quando se aplica |
@@ -35,13 +35,35 @@ Um pattern ou decisão que vale para backend e frontend vai na região principal
 | `substituida_por` | link para a nota nova | só quando `obsoleto` |
 | `criado` / `atualizado` | `AAAA-MM-DD` | sim |
 
+Toda nota nasce como `rascunho` (os templates já vêm assim). Só vira `ativo` depois que o dev confere, porque a IA segue nota `ativo` acima do conhecimento geral dela.
+
+### Campos exclusivos
+
+| Campo | Tipo de nota | Valores | Obrigatório |
+|---|---|---|---|
+| `alvo` | `captura` | tipo que a captura vai virar: `decisao`, `convencao`, `pattern`, `aprendizado`, `refatoracao`, `checklist` | sim |
+| `origem` | `captura` | `ia` ou `dev` | sim |
+| `nota_existente` | `captura` | caminho da nota que a captura atualiza | quando a captura mescla em nota existente |
+| `projeto` | `captura` | nome do projeto, texto solto, ex.: `portal-vendas` | quando se aplica |
+| `repo` | `projeto` | URL do repositório | quando há repo |
+
+Na captura, `projeto` é texto solto e singular, para capturar rápido. Ao promover a captura, ele vira `projetos`, uma lista de links.
+
 ## Vocabulário de tags
 
 Use só estas. Tag nova entra aqui primeiro.
 
 - **Eixo:** `estrutura`, `codificacao`, `refatoracao`, `requisitos`, `pattern`, `arquitetura`
 - **Tema:** `dados`, `api`, `mensageria`, `resiliencia`, `performance`, `seguranca`, `testes`, `observabilidade`, `infra`
-- **Stack:** prefira o campo `stack` em vez de tag: `node`, `nestjs`, `typescript`, `postgres`, `aws`, `docker`, `react`
+
+## Vocabulário de stack
+
+Use no campo `stack`, não em `tags`. Valor novo entra aqui primeiro.
+
+- **Backend (stack principal):** `node`, `nestjs`, `typescript`
+- **Frontend:** a definir quando a região começar a receber notas.
+
+A stack principal é o norte do vault. Escreva **Regra** e **Por quê** sem depender da stack e deixe o específico em **Como é aplicada**. Assim, a IA consegue transpor a nota para outra stack (ver `AGENTS.md`).
 
 ## Regras de escrita
 

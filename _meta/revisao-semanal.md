@@ -13,6 +13,7 @@ Decida uma de três:
 1. **Promover:** é algo novo e durável.
    - Crie a nota com o template do tipo `alvo`, na pasta certa (ver [[taxonomia]]).
    - Reescreva com calma: título afirmativo, porquê explícito, links.
+   - A nota nasce `rascunho`. Mude para `ativo` só depois de conferir o texto final.
    - Apague a captura.
 2. **Mesclar:** já existe nota sobre isso.
    - Atualize a nota existente e o campo `atualizado`.

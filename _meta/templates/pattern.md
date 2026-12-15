@@ -2,7 +2,7 @@
 tipo: pattern
 dominio: 
 stack: []
-status: ativo
+status: rascunho
 tags: [pattern]
 projetos: []
 fontes: []

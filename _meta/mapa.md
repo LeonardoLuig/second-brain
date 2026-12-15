@@ -6,7 +6,7 @@ tipo: indice
 Ponto de entrada, para você e para a IA.
 
 ## Regiões
-- [[10-backend/_index|Backend]]: servidor, APIs, dados e infra (ex.: Node.js, NestJS, PostgreSQL, AWS)
+- [[10-backend/_index|Backend]]: servidor, APIs, dados e infra (stack principal: Node.js, NestJS, TypeScript)
 - [[20-frontend/_index|Frontend]]: interface e cliente (ex.: React, TypeScript)
 - [[30-arquitetura/_index|Arquitetura]]: decisões que cruzam regiões e princípios
 - [[40-requisitos/_index|Requisitos]]: checklists e armadilhas de levantamento

@@ -2,7 +2,7 @@
 tipo: refatoracao
 dominio: 
 stack: []
-status: ativo
+status: rascunho
 tags: [refatoracao]
 projetos: []
 fontes: []

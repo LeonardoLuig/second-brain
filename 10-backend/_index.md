@@ -4,7 +4,7 @@ dominio: backend
 ---
 # Backend
 
-Como o backend é desenvolvido neste vault, em qualquer stack (ex.: Node.js, NestJS, PostgreSQL, AWS).
+Como o backend é desenvolvido neste vault, em qualquer stack (stack principal: Node.js, NestJS, TypeScript).
 
 | Pasta | O que vai | Tipo |
 |---|---|---|

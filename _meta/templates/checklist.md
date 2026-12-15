@@ -2,7 +2,7 @@
 tipo: checklist
 dominio: requisitos
 stack: []
-status: ativo
+status: rascunho
 tags: [requisitos]
 projetos: []
 fontes: []
