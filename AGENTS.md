@@ -122,6 +122,25 @@ Notas fora de `00-inbox/` só mudam quando o dev pede, normalmente na revisão s
 
 ---
 
+## Ferramentas (obsidian-skills)
+
+O vault declara o plugin [obsidianmd/obsidian-skills](https://github.com/obsidianmd/obsidian-skills) em `.claude/settings.json`. As skills são o **como**; este contrato continua sendo o **quê** e o **onde**. Nenhuma skill libera escrever fora de `00-inbox/` sem pedido do dev.
+
+| Operação no vault | Skill |
+|---|---|
+| Escrever ou editar nota (frontmatter, wikilinks, callouts) | `obsidian-markdown` |
+| Pesquisar, ler, ver backlinks e tags | `obsidian-cli` (`search`, `read`, `backlinks`, `tags`) |
+| Renomear ou mover nota | `obsidian-cli` (`rename`, `move`), nunca `mv`, para o Obsidian atualizar os links |
+| Mexer em `_meta/painel.base` ou criar outra view | `obsidian-bases` |
+| Trazer uma página web como fonte | `defuddle` (só para você ler; o vault guarda o link e o que o dev tirou dela) |
+
+Regras de uso:
+- **Obsidian fechado ou CLI indisponível:** use as ferramentas de arquivo (ler, buscar, editar) direto nos `.md`. O conteúdo e as regras não mudam. Só `rename` e `move` esperam o CLI, porque sem ele os links quebram. Nesse caso, avise o dev.
+- **Nunca** use `obsidian delete` nem `obsidian eval`; os dois estão bloqueados em `.claude/settings.json`. Para tirar uma nota de uso, marque como obsoleta.
+- Ao criar nota, siga o template do tipo em `_meta/templates/` e os nomes de `_meta/taxonomia.md`, mesmo quando a skill sugerir outro formato.
+
+---
+
 ## Fechamento de sessão
 
 Ao concluir uma tarefa de desenvolvimento, confira a tabela de gatilhos.

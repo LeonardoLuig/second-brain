@@ -1,0 +1,31 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-settings.json",
+  "extraKnownMarketplaces": {
+    "obsidian-skills": {
+      "source": {
+        "source": "github",
+        "repo": "obsidianmd/obsidian-skills"
+      }
+    }
+  },
+  "enabledPlugins": {
+    "obsidian@obsidian-skills": true
+  },
+  "permissions": {
+    "allow": [
+      "Bash(obsidian help*)",
+      "Bash(obsidian read *)",
+      "Bash(obsidian search *)",
+      "Bash(obsidian backlinks *)",
+      "Bash(obsidian links *)",
+      "Bash(obsidian tags*)",
+      "Bash(obsidian properties*)",
+      "Bash(obsidian files*)",
+      "Bash(obsidian folders*)"
+    ],
+    "deny": [
+      "Bash(obsidian delete *)",
+      "Bash(obsidian eval *)"
+    ]
+  }
+}

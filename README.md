@@ -50,7 +50,9 @@ E o tipo `aprendizado` (bug ou TIL) alimenta todos os eixos.
 
 ## Próximo passo: IA escrevendo durante o dev
 
-O `AGENTS.md` já funciona como especificação. Seja qual for o caminho (MCP de Obsidian, skill, ou o Claude Code apontando para a pasta), o comportamento da IA é definido por ele: gatilhos, o que não escrever, o formato da captura e a regra de só escrever no inbox.
+O `AGENTS.md` já funciona como especificação: gatilhos, o que não escrever, o formato da captura e a regra de só escrever no inbox.
+
+O caminho escolhido é o Claude Code com as [obsidian-skills](https://github.com/obsidianmd/obsidian-skills). O `.claude/settings.json` declara o plugin, então o Claude Code oferece a instalação ao abrir o vault. Para a skill `obsidian-cli` funcionar, ative o CLI no Obsidian (*Configurações → Geral → Command line interface*, veja a [doc do CLI](https://help.obsidian.md/cli)) e deixe o app aberto. Sem o CLI, a IA trabalha direto nos arquivos `.md`. Preferências pessoais ficam em `.claude/settings.local.json`, que não é versionado.
 
 O `CLAUDE.md` fica como garantia: ele importa o `AGENTS.md` com `@AGENTS.md`, então o Claude Code carrega o contrato mesmo onde não lê o `AGENTS.md` sozinho. **Não remova essa linha.** Se existir um `CLAUDE.md` sem o import, o Claude Code lê só ele e ignora o `AGENTS.md`.
 
